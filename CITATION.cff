@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite it as below."
+title: "Astro Archive: NASA OSDR AI Knowledge-Graph Explorer"
+version: "1.0.0"
+date-released: "2026-11-27"
+authors:
+  - family-names: "Dana"
+    given-names: "Gaston Jay"
+    alias: "GasMan"
+    orcid: "https://orcid.org/0009-0007-1011-860X"
+    affiliation: "Independent Researcher; NASA OSDR Analysis Working Groups (Volunteer Contributor)"
+    city: "San Antonio"
+    region: "TX"
+    country: "US"
+repository-code: "https://github.com/gastondana627/Mongo_DB_NASA_OSDR"
+url: "https://astroarchive.streamlit.app/"
+keywords:
+  - "NASA OSDR"
+  - "Spaceflight Biology"
+  - "Knowledge Graphs"
+  - "Neo4j"
+  - "MongoDB Atlas"
